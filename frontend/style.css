@@ -1,0 +1,299 @@
+/* ===========================
+   GLOBAL
+=========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #F8F5FF;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+header {
+    background: #6C63FF;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    font-size: 32px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    margin-left: 25px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #FFD166;
+}
+
+/* ===========================
+   HOME
+=========================== */
+
+#home {
+    background: linear-gradient(135deg, #6C63FF, #9B7EDE);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+#home h2 {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+#home p {
+    font-size: 22px;
+    margin-top: 10px;
+}
+
+/* ===========================
+   SECTIONS
+=========================== */
+
+section {
+    padding: 70px 10%;
+}
+
+h2 {
+    color: #6C63FF;
+    margin-bottom: 25px;
+    font-size: 36px;
+    text-align: center;
+}
+
+/* ===========================
+   ABOUT
+=========================== */
+
+#about p {
+    text-align: center;
+    font-size: 19px;
+    max-width: 900px;
+    margin: auto;
+}
+
+/* ===========================
+   SKILLS
+=========================== */
+
+#skills ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    list-style: none;
+}
+
+#skills li {
+    background: #FF6B9D;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#skills li:hover {
+    transform: scale(1.08);
+    background: #E75480;
+}
+
+/* ===========================
+   PROJECT FORM
+=========================== */
+
+form {
+    max-width: 600px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+form input {
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+form input:focus {
+    outline: none;
+    border-color: #6C63FF;
+}
+
+form button {
+    background: #FF6B9D;
+    color: white;
+    border: none;
+    padding: 14px;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background: #E75480;
+}
+
+/* ===========================
+   PROJECT CARDS
+=========================== */
+
+#projectList {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px,1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(108,99,255,0.15);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card h3 {
+    color: #6C63FF;
+    margin-bottom: 10px;
+}
+
+.card p {
+    margin-bottom: 10px;
+}
+
+.card a {
+    color: #FF6B9D;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.card a:hover {
+    text-decoration: underline;
+}
+
+/* ===========================
+   EDUCATION
+=========================== */
+
+#education .card {
+    max-width: 700px;
+    margin: auto;
+    text-align: center;
+}
+
+/* ===========================
+   CONTACT
+=========================== */
+
+#contact {
+    background: #EFEBFF;
+}
+
+#contact p {
+    text-align: center;
+    font-size: 18px;
+    margin: 12px;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer {
+    background: #6C63FF;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* ===========================
+   SCROLLBAR
+=========================== */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #F8F5FF;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #6C63FF;
+    border-radius: 10px;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+header{
+    flex-direction: column;
+    padding: 20px;
+}
+
+header h1{
+    margin-bottom: 15px;
+}
+
+nav{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+nav a{
+    margin:10px;
+}
+
+#home h2{
+    font-size:36px;
+}
+
+#home p{
+    font-size:18px;
+}
+
+section{
+    padding:50px 20px;
+}
+
+}
