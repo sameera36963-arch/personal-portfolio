@@ -4,7 +4,7 @@ const projectForm = document.getElementById("projectForm");
 // Load all projects
 async function loadProjects() {
     try {
-        const response = await fetch("http://localhost:5000/api/projects");
+        const response = await fetch("https://personal-portfolio-backend-ngzj.onrender.com/api/projects");
         const projects = await response.json();
 
         projectList.innerHTML = "";
@@ -38,7 +38,7 @@ projectForm.addEventListener("submit", async (e) => {
     };
 
     try {
-        await fetch("http://localhost:5000/api/projects", {
+        await fetch("https://personal-portfolio-backend-ngzj.onrender.com/api/projects", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
